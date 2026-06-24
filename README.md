@@ -1,3 +1,5 @@
+![Preview](preview.png)
+
 # 📊 Sales Dashboard
 
 Fullstack-дашборд аналитики продаж — **Nuxt 3** + **NestJS** + **PostgreSQL** + **Vuetify 3**.
